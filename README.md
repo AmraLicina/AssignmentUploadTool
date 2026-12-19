@@ -44,9 +44,9 @@ Da es kein Backend gibt, sind alle Daten und Benutzer **Beispieldaten**. Die Anm
 - **Klare, reduzierte Gestaltung:** Ruhige Farbpalette, gut lesbare Tabellen, eindeutige Buttons
 - **Emotionale Gestaltung:** Der Katzen-Assistent macht die Plattform zugänglicher und motiviert mit aufmunternden Nachrichten
 
-## Mein Beitrag
+## Beiträg
 
-Entstanden in einer Gruppe mit drei weiteren Personen. Alle waren an Konzeption und Gestaltung der UI/UX beteiligt. Mein Anteil: Login-Seite, Previous-Assignments-Seite, Grafiken, Farbpalette.
+Entstanden in einer Gruppe mit drei weiteren Personen. Alle waren an Konzeption und Gestaltung der UI/UX beteiligt.
 
 ## Team
 
